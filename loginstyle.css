@@ -1,0 +1,125 @@
+@keyframes shrinkinganim{
+ 0%{
+    transform: scale(1) rotateZ(0deg);
+  }
+  100%{
+   transform: scale(0) rotateZ(720deg);
+  }
+}
+body{
+  padding: 0vh;
+margin: 0px;
+background: linear-gradient(white,hotpink);
+overflow: hidden;
+}
+#form{
+  padding: 2vh 3vw;
+  border-radius:40px;
+  height: 56vh;
+  justify-content: center;
+  width: 70vw;
+  background: none;
+  user-select: none;
+  margin-top: 0vh;
+}  
+input#username , input#password{
+  margin: 2vh 0;
+  border: 1px solid rgba(0, 0, 0, 0.8);
+  border-radius: 25px;
+  padding: 1.5vh;
+  background: rgba(255,255,255,0.6);
+  color: black;
+  width: 66vw;
+  font-family: fantasy;
+  letter-spacing: 3px;
+  font-weight: bold;
+  font-size: 3vw;
+}
+input:focus{
+  outline: 5px solid rgba(0, 0, 0, 0.3);
+}
+#btn{
+  border-radius: 12px;
+  border: hidden;
+  background: rgba(0, 0, 0, 0.35);
+  color: white;
+  font-family: fantasy;
+  transition: all 0.01s ease-in-out;
+  box-shadow: 0px 0px 10px 0px;
+  letter-spacing: 4px;
+  padding: 1.1vh 3vw;
+  font-size: 3vw;
+  position: fixed;
+  right: 18vw;
+}
+#btn:active{
+  transform: scale(0.9);
+  background: rgba(60, 153, 255, 0.6);
+  color: #000;
+}
+#btn:hover{
+  cursor: pointer;
+}
+input::placeholder{
+  color: rgba(0, 0, 0, 0.5);
+  font-family: fantasy ;
+  font-weight: 1;
+  }
+#wrapper2{
+  height: 100vh;
+width: 100vw;
+transform-origin: center;
+background: linear-gradient(rgba(256, 256, 256, 1), rgba(73, 80, 255, 1));
+background-repeat: no-repeat;
+background-size: cover;
+display: flex;
+justify-content: center;
+}
+h4{
+  font-size: 3.5vw;
+  margin-left: 7vw;
+  margin-top: 4vh;
+  font-family: fantasy;
+  text-transform: capitalize;
+}
+#lnbtn{
+  color: darkblue;
+  text-decoration: underline;
+}
+#ln{
+  width: 15vw;
+  font-size: 4.5vw;
+  border-bottom: 1vh solid #428DFFC7;
+  border-top: 1vh solid rgba(255, 61, 239, 0.6);
+  text-align: center;
+  border-bottom-left-radius: 3vw;
+  border-top-right-radius: 3vw;
+  font-family: cursive;
+}
+#gstbtn{
+  font-size: 3vw;
+  padding: 1vh 2vw;
+  background: rgba(61, 200, 255, 0.3);
+  border-radius: 15px;
+  margin-left: 27.6vw;
+  margin-top: -2vh;
+  border: none;
+  font-family: fantasy;
+}
+#gstbtn:hover{
+  border: 3px solid rgba(0, 0, 250, 0.3);
+  cursor: pointer;
+  transform: scale(1.05);
+  background: rgba(255, 201, 60, 0.05);
+ color: rgba(0, 0, 250, 1);
+}
+#ftwd{
+  text-decoration: none;
+  text-transform: capitalize;
+  font-family: fantasy;
+  box-shadow: 0px 2px 4px 2px gray;
+  border-radius: 10px;
+  padding: 0.7vh 0.7vw;
+  font-size: 2.5vw;
+  margin-left: 0.8vw;
+}

@@ -1,0 +1,55 @@
+*{
+  padding: 0;
+  margin: 0;
+}
+body{
+  padding: 0vh 0vw;
+  user-select: none;
+  background: skyblue;
+}
+#stgbkbtn{
+  padding: 0.6vh 2vw;
+  border: hidden;
+  position: sticky;
+  margin-top: 2vh;
+  background: #F3FFB7;
+  border-radius: 2vh;
+  font-family: fantasy;
+  transition: all 0.2s ease;
+  font-weight: bold;
+  margin-bottom: 1.5vh;
+}
+#stgbkbtn:active{
+  transform: scale(0.8);
+}
+#stgkbtn:hover{
+  cursor: pointer;
+}
+h4{
+  padding: 1vh 3vw;
+  background: rgba(0,0,0,0.1);
+  margin: 3vh 2vw;
+  border-radius: 4vh ;
+  display: flex;
+  text-align: center;
+  border: 0.2vi solid black;
+  box-shadow: 0px 3px 8px 3px #212319ED;
+}
+nav{
+  display: flex ;
+  background: rgba(118, 64, 255, 0.83);
+  padding: 1vi;
+  width: 100%;
+  justify-content: center;
+  position: fixed;
+}
+p{
+  padding: 0.6vh 1vw;
+  font-weight: bold;
+  font-size: 24px;
+  background: rgba(209, 191, 255, 0.83);
+  border-top: 6px solid purple;
+  border-bottom: 6px solid deeppink;
+  border-bottom-left-radius: 20px;
+  border-top-right-radius: 20px;
+}

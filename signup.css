@@ -1,0 +1,97 @@
+@keyframes shrinkinganim{
+  0%{
+    transform: scale(1) rotateZ(0deg);
+  }
+  100%{
+   transform: scale(0) rotateZ(720deg);
+  }
+}
+body{
+  padding: 0vh;
+  margin: 0px;
+  background: linear-gradient(rgba(256, 256, 256, 1), rgba(73, 80, 255, 1));
+  overflow: hidden;
+}
+#form{
+  padding: 2vh 3vw;
+  border-radius:40px;
+  height: 56vh;
+  justify-content: center;
+  width: 70vw;
+  background: none;
+  user-select: none;
+  margin-top: 0vh;
+}  
+input#username , input#password{
+  margin: 2vh 0;
+  border: 1px solid rgba(0, 0, 0, 0.8);
+  border-radius: 25px;
+  padding: 1.5vh;
+  background: rgba(255,255,255,0.6);
+  color: black;
+  width: 66vw;
+  font-family: fantasy;
+  letter-spacing: 3px;
+  font-weight: bold;
+  font-size: 3vw;
+}
+input:focus{
+  outline: 5px solid rgba(0, 0, 0, 0.3);
+}
+#btn2{
+  border-radius: 18px;
+  border: hidden;
+  background: rgba(0, 0, 0, 0.35);
+  color: white;
+  font-family: fantasy;
+  transition: all 0.01s ease-in-out;
+  box-shadow: 0px 0px 10px 0px;
+  letter-spacing: 3px;
+  padding: 1.1vh 2vw;
+  font-size: 3vw;
+  margin-left: 45vw;
+}
+#btn2:active{
+  background: rgba(109, 178, 255, 0.95);
+  color: #000000;
+  transform: scale(0.9);
+}
+#btn2:hover{
+  cursor: pointer;
+}
+input::placeholder{
+  color: rgba(0, 0, 0, 0.5);
+  font-family: fantasy ;
+  font-weight: 1;
+  }
+#wrapper {
+  height: 100vh;
+  width: 100vw;
+  transform-origin: center;
+  background: linear-gradient(rgba(256, 256, 256, 1), hotpink);
+  background-repeat: no-repeat;
+  background-size: cover;
+  display: flex;
+  justify-content: center;
+}
+h4{
+  font-size: 3.5vw;
+  margin-left: 7vw;
+  margin-top: 4vh;
+  font-family: fantasy;
+  text-transform: capitalize;
+}
+#snbtn{
+  color: darkblue;
+  text-decoration: underline;
+}
+#sn{
+  width: 17vw;
+  font-size: 4.5vw;
+  border-bottom: 1vh solid rgba(206, 206, 255, 1);
+  border-top: 1vh solid rgba(255, 61, 239, 0.6);
+  text-align: center;
+  border-bottom-left-radius: 3vw;
+  border-top-right-radius: 3vw;
+  font-family: cursive;
+}
